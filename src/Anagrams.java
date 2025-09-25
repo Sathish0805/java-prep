@@ -18,7 +18,7 @@ public class Anagrams {
         if (Arrays.equals(firstArray, secondArray)) {
             System.out.println("Anagram");
         }else{
-            System.out.println("Not an Anagram");
+            System.out.println("Not an Anagram..");
         }
     }
 }
